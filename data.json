@@ -1045,8 +1045,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1795888336000,
-   "last_msg": "收工 1129 HP 凌晨：兒童未來館影片 06 版紀錄（共用記憶收工紀錄）"
+   "last_ts": 1795949271000,
+   "last_msg": "收工 1129 HP：共用記憶補 3D 報告與機電簡報準備；新增 3D 開案用量記錄規矩；索引同步"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1795923559000,
-   "last_msg": "Craft & Core Design 1.1.4：參考清單加第 8～11 筆（閥件符號、撒水警報閥組、Raraco 手機掃描、3D Model Anything），說明檔加待試用表（只記錄，未安裝）"
+   "last_ts": 1795949265000,
+   "last_msg": "工作報告：11/29 產出 001～006（說明文件事項、3D 工作規範第一版、工作規模報告初稿與第二版、機電簡報初稿與問答準備）"
   },
   {
    "exists": true,
@@ -1256,7 +1256,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1795942092595,
- "generated_text": "11/29 16:48",
+ "generated": 1795949417049,
+ "generated_text": "11/29 18:50",
  "host": "HP"
 }
