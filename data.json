@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1795435800000,
-   "last_msg": "Craft & Core Design 1.0.9：技能檔備份進技能檔資料夾（四個 three.js 技能，含授權與來源說明），說明檔與技能參考補註正本位置"
+   "last_ts": 1795916293000,
+   "last_msg": "Craft & Core Design 1.1.0：新增投標 3D 鐵律與經驗彙整（苗栗醫院、兒童未來館兩案：鐵律 46 條、出入規矩、工作流程、困難與解法、檢查清單），說明檔補檔案表與版本"
   },
   {
    "exists": true,
@@ -1251,7 +1251,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1795888376873,
- "generated_text": "11/29 01:52",
+ "generated": 1795916435788,
+ "generated_text": "11/29 09:40",
  "host": "HP"
 }
