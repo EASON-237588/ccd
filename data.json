@@ -611,7 +611,7 @@
     },
     {
      "level": "warn",
-     "text": "浮水印慣例（2026-11-02 使用者定）：所有 3D 作品一律用「Chong Wei Technology Engineering Co., Ltd.」，45 度斜排滑動、透明度 0.5；新作品照抄現有 #wm 樣式（格子寬 760、第二行 x 394），不要換別的文字，除非使用者另外指定"
+     "text": "浮水印慣例（2026-11-02 使用者定）：所有 3D 作品一律用「Chong Wei Technology Engineering Co., Ltd.」（2026-12-03 使用者補：投標案作品如苗栗、兒童未來館例外，加之前先問），45 度斜排滑動、透明度 0.5；新作品照抄現有 #wm 樣式（格子寬 760、第二行 x 394），不要換別的文字，除非使用者另外指定"
     }
    ],
    "repo": "bathroom-plumbing-3d"
@@ -1045,8 +1045,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796256576000,
-   "last_msg": "記憶盤點 1129：補處理進度（1203 HP）"
+   "last_ts": 1796256719000,
+   "last_msg": "記憶盤點 1129 甲類：照使用者 1203 決定處理四項矛盾"
   },
   {
    "exists": true,
@@ -1256,7 +1256,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796256663456,
- "generated_text": "12/03 08:11",
+ "generated": 1796256727938,
+ "generated_text": "12/03 08:12",
  "host": "HP"
 }
