@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796456024000,
-   "last_msg": "system-flow-diagram-import：覆蓋表加接地觀念與醫療氣體"
+   "last_ts": 1796456906000,
+   "last_msg": "system-flow-diagram-import：覆蓋表加護理呼叫"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796456019000,
-   "last_msg": "參考影片第53～54筆：接地棒說明、醫療氣體中央供應；對照表與說明1.1.46"
+   "last_ts": 1796456901000,
+   "last_msg": "參考影片第55筆：IP護理呼叫系統圖；對照表與說明1.1.47"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796456161046,
- "generated_text": "12/05 15:36",
+ "generated": 1796457079579,
+ "generated_text": "12/05 15:51",
  "host": "HP"
 }
