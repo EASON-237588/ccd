@@ -1045,8 +1045,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796441173000,
-   "last_msg": "待辦：兒童未來館下午演練匯入參考資料畫七大系統流程圖"
+   "last_ts": 1796441621000,
+   "last_msg": "3D先查對照表規矩補畫法標竿"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796441178000,
-   "last_msg": "記下最終目標與覆蓋缺口，版本 1.1.13"
+   "last_ts": 1796441615000,
+   "last_msg": "新增畫法標竿並排比較，對照表加畫面表現，版本 1.1.14"
   },
   {
    "exists": true,
@@ -1256,7 +1256,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796441201988,
- "generated_text": "12/05 11:26",
+ "generated": 1796441765682,
+ "generated_text": "12/05 11:36",
  "host": "HP"
 }
