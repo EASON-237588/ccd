@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796444790000,
-   "last_msg": "第20筆：使用者說收錄"
+   "last_ts": 1796444954000,
+   "last_msg": "參考影片加第21筆 VRF多聯空調（AI內容，僅借畫法）；對照表空調加VRF列；版本1.1.22"
   },
   {
    "exists": true,
@@ -1256,7 +1256,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796444944114,
- "generated_text": "12/05 12:29",
+ "generated": 1796445135270,
+ "generated_text": "12/05 12:32",
  "host": "HP"
 }
