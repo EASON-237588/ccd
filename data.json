@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796459310000,
-   "last_msg": "system-flow-diagram-import：覆蓋表消防加70"
+   "last_ts": 1796459456000,
+   "last_msg": "覆蓋表同步：排水加 71"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796459305000,
-   "last_msg": "參考影片第70筆：消防立管系統動畫；對照表與說明1.1.62"
+   "last_ts": 1796459452000,
+   "last_msg": "參考影片加第 71 筆雙泵三浮球集水坑控制；對照表與覆蓋表更新"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796459334803,
- "generated_text": "12/05 16:28",
+ "generated": 1796459524773,
+ "generated_text": "12/05 16:32",
  "host": "HP"
 }
