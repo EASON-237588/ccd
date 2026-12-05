@@ -1045,8 +1045,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796464711000,
-   "last_msg": "待辦加：3D資訊七大系統參考影片補缺口"
+   "last_ts": 1796466699000,
+   "last_msg": "待辦：刪除三條已不需要的 3D 待辦（使用者確認）"
   },
   {
    "exists": true,
@@ -1262,7 +1262,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796466578103,
- "generated_text": "12/05 18:29",
+ "generated": 1796466766187,
+ "generated_text": "12/05 18:32",
  "host": "HP"
 }
