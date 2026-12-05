@@ -1045,8 +1045,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796440552000,
-   "last_msg": "待辦：兒童未來館試畫空調系統流程圖"
+   "last_ts": 1796440750000,
+   "last_msg": "空調提醒記憶補第15筆"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796440445000,
-   "last_msg": "空調系統流程圖列為必做提醒，版本 1.1.10"
+   "last_ts": 1796440815000,
+   "last_msg": "第14筆：使用者說列入參考資料"
   },
   {
    "exists": true,
@@ -1251,7 +1251,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796440631652,
- "generated_text": "12/05 11:17",
+ "generated": 1796440822647,
+ "generated_text": "12/05 11:20",
  "host": "HP"
 }
