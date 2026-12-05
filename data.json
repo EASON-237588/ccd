@@ -1045,8 +1045,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796441841000,
-   "last_msg": "3D規矩入口改先讀3D設計規範"
+   "last_ts": 1796441955000,
+   "last_msg": "管理包：3D資訊顯示名稱改為3D資料庫＋3D設計規範"
   },
   {
    "exists": true,
@@ -1256,7 +1256,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796441957406,
- "generated_text": "12/05 11:39",
+ "generated": 1796442146537,
+ "generated_text": "12/05 11:42",
  "host": "HP"
 }
