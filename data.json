@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796455739000,
-   "last_msg": "系統流程圖技能：覆蓋表補高層配電、緊急照明、廣播、集水坑"
+   "last_ts": 1796456024000,
+   "last_msg": "system-flow-diagram-import：覆蓋表加接地觀念與醫療氣體"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796455733000,
-   "last_msg": "參考影片加第49～52筆：緊急照明、公共廣播、高層配電、集水坑（YouTube，1.1.45）"
+   "last_ts": 1796456019000,
+   "last_msg": "參考影片第53～54筆：接地棒說明、醫療氣體中央供應；對照表與說明1.1.46"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796455788880,
- "generated_text": "12/05 15:29",
+ "generated": 1796456161046,
+ "generated_text": "12/05 15:36",
  "host": "HP"
 }
