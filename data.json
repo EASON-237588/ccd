@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796463456000,
-   "last_msg": "技能覆蓋表消防加第109筆"
+   "last_ts": 1796463567000,
+   "last_msg": "技能覆蓋表消防加第110筆"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796463452000,
-   "last_msg": "參考影片加第109筆大葉大學手提滅火器展示室"
+   "last_ts": 1796463563000,
+   "last_msg": "參考影片加第110筆大葉大學避難特色教學實驗室新聞實拍"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796463497583,
- "generated_text": "12/05 17:38",
+ "generated": 1796463684958,
+ "generated_text": "12/05 17:41",
  "host": "HP"
 }
