@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796462536000,
-   "last_msg": "技能覆蓋表消防加第96筆"
+   "last_ts": 1796462704000,
+   "last_msg": "技能覆蓋表消防加第98筆"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796462530000,
-   "last_msg": "參考影片加第96筆大葉大學自動撒水設備3D動畫"
+   "last_ts": 1796462699000,
+   "last_msg": "參考影片加第98筆大葉大學消防泵浦機組3D動畫"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796462553684,
- "generated_text": "12/05 17:22",
+ "generated": 1796462742618,
+ "generated_text": "12/05 17:25",
  "host": "HP"
 }
