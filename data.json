@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796448362000,
-   "last_msg": "參考影片第29筆（機場空調，Syed Adil）：每2秒逐張看完；屋頂冰水機到散流器、BMS控制畫面、真實機房疊發光管線、冷暖雙色氣流；截圖29張；1.1.34"
+   "last_ts": 1796448641000,
+   "last_msg": "參考影片第29筆：記錄使用者評語（人流動線、空間、空氣流動）"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796448543919,
- "generated_text": "12/05 13:29",
+ "generated": 1796448736058,
+ "generated_text": "12/05 13:32",
  "host": "HP"
 }
