@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796448373000,
-   "last_msg": "system-flow-diagram-import：覆蓋表弱電加第29筆BMS控制畫面"
+   "last_ts": 1796449177000,
+   "last_msg": "system-flow-diagram-import：覆蓋表電力加第31筆（走廊照明）"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796448865000,
-   "last_msg": "參考影片第30筆（水冷冷卻系統，Jyoti）：10秒循環逐秒看完；熱橘冷藍、水塔噴淋、氣流絲帶、黃昏夜景；截圖11張；1.1.35"
+   "last_ts": 1796449170000,
+   "last_msg": "參考影片第31筆（走廊照明四法）：照明設計帳號；新增對照表照明一段與畫法標竿走廊照明；電力覆蓋表更新；1.1.36"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796448927001,
- "generated_text": "12/05 13:35",
+ "generated": 1796449303895,
+ "generated_text": "12/05 13:41",
  "host": "HP"
 }
