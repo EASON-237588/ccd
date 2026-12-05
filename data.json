@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796441949000,
-   "last_msg": "標題改為3D資料庫＋3D設計規範，版本 1.1.16"
+   "last_ts": 1796443326000,
+   "last_msg": "參考影片加第16筆EV停車區撒水，對照表與畫法標竿補充，版本 1.1.17"
   },
   {
    "exists": true,
@@ -1256,7 +1256,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796442146537,
- "generated_text": "12/05 11:42",
+ "generated": 1796443438477,
+ "generated_text": "12/05 12:03",
  "host": "HP"
 }
