@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796460438000,
-   "last_msg": "覆蓋表同步：給水加 78"
+   "last_ts": 1796460592000,
+   "last_msg": "覆蓋表同步：瓦斯加 79"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796460433000,
-   "last_msg": "參考影片加第 78 筆水錶室說明與市政進水到各層流程圖；對照表與覆蓋表更新"
+   "last_ts": 1796460588000,
+   "last_msg": "參考影片加第 79 筆燃氣暖爐動畫（瓦斯設備與排氣）；對照表與覆蓋表更新"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796460474955,
- "generated_text": "12/05 16:47",
+ "generated": 1796460666008,
+ "generated_text": "12/05 16:51",
  "host": "HP"
 }
