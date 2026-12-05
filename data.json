@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796460965000,
-   "last_msg": "覆蓋表同步：給水加 82"
+   "last_ts": 1796461216000,
+   "last_msg": "覆蓋表同步：排水加 84"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796460960000,
-   "last_msg": "參考影片加第 82 筆大樓現場汙水回用系統；對照表與覆蓋表更新"
+   "last_ts": 1796461211000,
+   "last_msg": "參考影片加第 84 筆台灣排水設計圖看圖說明；對照表與覆蓋表更新"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796461042651,
- "generated_text": "12/05 16:57",
+ "generated": 1796461232547,
+ "generated_text": "12/05 17:00",
  "host": "HP"
 }
