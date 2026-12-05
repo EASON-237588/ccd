@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796458695000,
-   "last_msg": "system-flow-diagram-import：覆蓋表弱電加66"
+   "last_ts": 1796458951000,
+   "last_msg": "system-flow-diagram-import：覆蓋表電力加67"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796458690000,
-   "last_msg": "參考影片第66筆：門禁基礎（Kantech 2D動畫）；對照表與說明1.1.58"
+   "last_ts": 1796458942000,
+   "last_msg": "參考影片第67筆：單相住宅配線圖（配電盤與插座燈具迴路）；對照表與說明1.1.59"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796458767352,
- "generated_text": "12/05 16:19",
+ "generated": 1796458955945,
+ "generated_text": "12/05 16:22",
  "host": "HP"
 }
