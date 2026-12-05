@@ -699,7 +699,7 @@
   },
   {
    "id": "3d-info",
-   "name": "3D資訊",
+   "name": "3D資料庫＋3D設計規範",
    "en": "3D Info",
    "cat": "建築&營造工具",
    "live": "",
@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796441183000,
-   "last_msg": "新增技能：參考資料匯入本案畫七大系統流程圖"
+   "last_ts": 1796441837000,
+   "last_msg": "3D技能入口改先讀3D設計規範"
   },
   {
    "exists": true,
@@ -1045,8 +1045,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796441621000,
-   "last_msg": "3D先查對照表規矩補畫法標竿"
+   "last_ts": 1796441841000,
+   "last_msg": "3D規矩入口改先讀3D設計規範"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796441615000,
-   "last_msg": "新增畫法標竿並排比較，對照表加畫面表現，版本 1.1.14"
+   "last_ts": 1796441949000,
+   "last_msg": "標題改為3D資料庫＋3D設計規範，版本 1.1.16"
   },
   {
    "exists": true,
@@ -1256,7 +1256,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796441765682,
- "generated_text": "12/05 11:36",
+ "generated": 1796441957406,
+ "generated_text": "12/05 11:39",
  "host": "HP"
 }
