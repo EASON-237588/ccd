@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796453464000,
-   "last_msg": "參考影片加第45～47筆：一般型火警、火警圖控軟體、三室化糞池（1.1.43）"
+   "last_ts": 1796455039000,
+   "last_msg": "參考影片加第48筆：廚房油脂截留槽（1.1.44）"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796453573604,
- "generated_text": "12/05 14:52",
+ "generated": 1796455043425,
+ "generated_text": "12/05 15:17",
  "host": "HP"
 }
