@@ -1045,8 +1045,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796441955000,
-   "last_msg": "管理包：3D資訊顯示名稱改為3D資料庫＋3D設計規範"
+   "last_ts": 1796445292000,
+   "last_msg": "記憶：看影片要從頭到尾、也看房子剖面結構畫法（1205）"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796444954000,
-   "last_msg": "參考影片加第21筆 VRF多聯空調（AI內容，僅借畫法）；對照表空調加VRF列；版本1.1.22"
+   "last_ts": 1796445287000,
+   "last_msg": "參考影片加第22筆 排氣空氣系統；畫法標竿加房子剖面結構畫法；規範定下每支從頭看到尾；版本1.1.23"
   },
   {
    "exists": true,
@@ -1256,7 +1256,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796445135270,
- "generated_text": "12/05 12:32",
+ "generated": 1796445325014,
+ "generated_text": "12/05 12:35",
  "host": "HP"
 }
