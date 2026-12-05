@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796459103000,
-   "last_msg": "system-flow-diagram-import：覆蓋表消防加69"
+   "last_ts": 1796459310000,
+   "last_msg": "system-flow-diagram-import：覆蓋表消防加70"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796459096000,
-   "last_msg": "參考影片第69筆：高倍泡沫雨淋系統3D動畫；對照表與說明1.1.61"
+   "last_ts": 1796459305000,
+   "last_msg": "參考影片第70筆：消防立管系統動畫；對照表與說明1.1.62"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796459145585,
- "generated_text": "12/05 16:25",
+ "generated": 1796459334803,
+ "generated_text": "12/05 16:28",
  "host": "HP"
 }
