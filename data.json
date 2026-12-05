@@ -1045,8 +1045,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796446444000,
-   "last_msg": "待辦：參考影片第1～23筆依七項檢查清單回頭重看"
+   "last_ts": 1796446765000,
+   "last_msg": "記憶：空間空調氣流動畫用參考影片特效（1205）"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796446628000,
-   "last_msg": "第25筆空調風系統：使用者決定改為已收錄"
+   "last_ts": 1796446809000,
+   "last_msg": "畫法標竿：加使用者指定的兩張空調氣流動畫截圖（第25筆）"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796446652783,
- "generated_text": "12/05 12:57",
+ "generated": 1796446843184,
+ "generated_text": "12/05 13:00",
  "host": "HP"
 }
