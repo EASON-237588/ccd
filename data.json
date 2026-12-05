@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796458951000,
-   "last_msg": "system-flow-diagram-import：覆蓋表電力加67"
+   "last_ts": 1796459103000,
+   "last_msg": "system-flow-diagram-import：覆蓋表消防加69"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796458942000,
-   "last_msg": "參考影片第67筆：單相住宅配線圖（配電盤與插座燈具迴路）；對照表與說明1.1.59"
+   "last_ts": 1796459096000,
+   "last_msg": "參考影片第69筆：高倍泡沫雨淋系統3D動畫；對照表與說明1.1.61"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796458955945,
- "generated_text": "12/05 16:22",
+ "generated": 1796459145585,
+ "generated_text": "12/05 16:25",
  "host": "HP"
 }
