@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796459456000,
-   "last_msg": "覆蓋表同步：排水加 71"
+   "last_ts": 1796459584000,
+   "last_msg": "覆蓋表同步：給水加 72"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796459452000,
-   "last_msg": "參考影片加第 71 筆雙泵三浮球集水坑控制；對照表與覆蓋表更新"
+   "last_ts": 1796459579000,
+   "last_msg": "參考影片加第 72 筆高層加壓泵房動作畫法；對照表與覆蓋表更新"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796459524773,
- "generated_text": "12/05 16:32",
+ "generated": 1796459715039,
+ "generated_text": "12/05 16:35",
  "host": "HP"
 }
