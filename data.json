@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796459996000,
-   "last_msg": "覆蓋表同步：空調加 75"
+   "last_ts": 1796460197000,
+   "last_msg": "覆蓋表同步：瓦斯加 76"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796459991000,
-   "last_msg": "參考影片加第 75 筆 AHU 運轉順序與 BMS 監控畫面；對照表與覆蓋表更新"
+   "last_ts": 1796460192000,
+   "last_msg": "參考影片加第 76 筆商用廚房瓦斯連動；對照表與覆蓋表更新"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796460093838,
- "generated_text": "12/05 16:41",
+ "generated": 1796460284160,
+ "generated_text": "12/05 16:44",
  "host": "HP"
 }
