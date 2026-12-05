@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796457579000,
-   "last_msg": "system-flow-diagram-import：覆蓋表弱電更新"
+   "last_ts": 1796457654000,
+   "last_msg": "system-flow-diagram-import：覆蓋表給水加58"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796457574000,
-   "last_msg": "參考影片第57筆：結構化佈線講義；對照表與說明1.1.49"
+   "last_ts": 1796457716000,
+   "last_msg": "參考影片第59筆：冷凝水U型水封講義；對照表與說明1.1.51"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796457636268,
- "generated_text": "12/05 16:00",
+ "generated": 1796457824567,
+ "generated_text": "12/05 16:03",
  "host": "HP"
 }
