@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796203377000,
-   "last_msg": "收工 1202 HP：加入 3D 工作規模報告 004（PDF）"
+   "last_ts": 1796438612000,
+   "last_msg": "參考影片加第12筆 Gill Saab 消防泵浦室，版本 1.1.5"
   },
   {
    "exists": true,
@@ -1246,7 +1246,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796437996014,
- "generated_text": "12/05 10:33",
+ "generated": 1796438739267,
+ "generated_text": "12/05 10:45",
  "host": "HP"
 }
