@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796445287000,
-   "last_msg": "參考影片加第22筆 排氣空氣系統；畫法標竿加房子剖面結構畫法；規範定下每支從頭看到尾；版本1.1.23"
+   "last_ts": 1796445371000,
+   "last_msg": "第19、21筆使用者決定改為已收錄"
   },
   {
    "exists": true,
@@ -1256,7 +1256,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796445325014,
- "generated_text": "12/05 12:35",
+ "generated": 1796445516308,
+ "generated_text": "12/05 12:38",
  "host": "HP"
 }
