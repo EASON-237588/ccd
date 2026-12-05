@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796447110000,
-   "last_msg": "system-flow-diagram-import：弱電覆蓋由無改為第26筆"
+   "last_ts": 1796448373000,
+   "last_msg": "system-flow-diagram-import：覆蓋表弱電加第29筆BMS控制畫面"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796447959000,
-   "last_msg": "參考影片第28筆（5層商場整棟空調，Syed Adil）：每2秒逐張看完，整棟剖面分色、豎井、廚房排煙、冷藏庫；截圖23張；對照表與畫法標竿補列；1.1.33"
+   "last_ts": 1796448362000,
+   "last_msg": "參考影片第29筆（機場空調，Syed Adil）：每2秒逐張看完；屋頂冰水機到散流器、BMS控制畫面、真實機房疊發光管線、冷暖雙色氣流；截圖29張；1.1.34"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796447984378,
- "generated_text": "12/05 13:19",
+ "generated": 1796448543919,
+ "generated_text": "12/05 13:29",
  "host": "HP"
 }
