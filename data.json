@@ -1021,8 +1021,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796463058000,
-   "last_msg": "技能覆蓋表消防加第103筆"
+   "last_ts": 1796463252000,
+   "last_msg": "技能覆蓋表消防加第106筆"
   },
   {
    "exists": true,
@@ -1119,8 +1119,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796463116000,
-   "last_msg": "參考影片加第104筆大葉大學室外消防栓3D動畫"
+   "last_ts": 1796463247000,
+   "last_msg": "參考影片加第106筆大葉大學水霧滅火設備3D動畫"
   },
   {
    "exists": true,
@@ -1266,7 +1266,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796463121264,
- "generated_text": "12/05 17:32",
+ "generated": 1796463309276,
+ "generated_text": "12/05 17:35",
  "host": "HP"
 }
