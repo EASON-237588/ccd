@@ -946,6 +946,26 @@
    ],
    "summary": "消防設備 3D 模型網頁，四個模型：模1 夜景剖面（四層樓＋地下消防水池、立式消防泵、撒水頭、水帶捲盤、消防栓，講消防用水量計算約 2,403 公升／分）、模2 泵浦室（架高圓柱水槽、臥式消防泵組、環狀配管、集合管出水）、模3 泵浦組（基座、型鋼底座、兩台臥式泵、立式多段泵、吸水與出水集管、控制櫃分批組裝＋水流方向）、模4 氣體滅火（鋼瓶室、機房、起火、氣體噴放）。網頁按播放有口白聲音，一律高畫質，畫面上有「注意事項」。依使用者 11/23 指定的參考短片自己建模。Craft & Core Design 1.5.4（1123 HP）。",
    "machine": "共用"
+  },
+  {
+   "id": "meeting-notes-app",
+   "name": "會議記錄App",
+   "en": "Meeting Notes App",
+   "cat": "系統與管理",
+   "live": "",
+   "summary": "自製會議記錄 App，取代月付約 600 元、只能用在蘋果手機的傳譯寶。手機（三星、蘋果都可）錄音 → 雲端轉接站 → 處理的電腦自動轉逐字稿（faster-whisper，顯示卡）並由 Claude 彙整成總結版與會議記錄版 → 手機上看，總結可一鍵分享到 LINE。手機版 0.2.3（1206 HP）。",
+   "notes": [
+    {
+     "level": "info",
+     "text": "處理服務：處理核心\\服務.py（埠 7802，開 http://127.0.0.1:7802 是手機配對條碼頁）。要先有 處理核心\\.venv（不進版控，新電腦要重裝 faster-whisper、nvidia-cublas-cu12、nvidia-cudnn-cu12、opencc-python-reimplemented、av<17）、設定.json，以及登入過的 Claude 命令列程式。12/06 只在 HP 跑過，還沒開機自動啟動、還沒搬公司電腦；兩台同時跑會搶同一件。"
+    },
+    {
+     "level": "info",
+     "text": "改手機頁面：改 手機版\\index.html、版本號加一，部署前先用 node 檢查整頁語法，再到 轉接站\\ 跑 npx wrangler deploy。轉接站是 Cloudflare Worker meeting-notes＋D1 meeting-notes。細節看共用記憶 meeting-notes-app-1206。"
+    }
+   ],
+   "machine": "共用",
+   "repo": "meeting-notes-app"
   }
  ],
  "status": [
@@ -1045,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796555061000,
-   "last_msg": "共用記憶：會議記錄 App 補 12/06 晚上進度（HP）"
+   "last_ts": 1796561875000,
+   "last_msg": "管理包：登記會議記錄 App（私人倉庫 meeting-notes-app）"
   },
   {
    "exists": true,
@@ -1190,6 +1210,13 @@
    "ver": "v1.4.0",
    "last_ts": 1795435136000,
    "last_msg": "說明檔加一行指向技能 fire-equipment-3d-ops"
+  },
+  {
+   "exists": true,
+   "git": true,
+   "ver": "",
+   "last_ts": 1796561727000,
+   "last_msg": "會議記錄 App 第一版：手機錄音→自動逐字稿→自動彙整→分享總結到 LINE"
   }
  ],
  "todos": [
@@ -1262,7 +1289,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796555147453,
- "generated_text": "12/06 19:05",
+ "generated": 1796561936077,
+ "generated_text": "12/06 20:58",
  "host": "HP"
 }
