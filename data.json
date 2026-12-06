@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796587485000,
-   "last_msg": "待辦：土建工序流程圖接力進度更新到第 7 項 v0.9（下一項 mat v0.10）"
+   "last_ts": 1796590649000,
+   "last_msg": "待辦：土建工序流程圖接力更新為第 8 項完成、下一項第 9 項 rc"
   },
   {
    "exists": true,
@@ -1277,13 +1277,13 @@
    "done": false
   },
   {
-   "text": "兒童未來館｜土建工序流程圖接力中：第 7 項 ramp 外車道與連通道 v0.9 已推（12/07 HP）。下一項第 8 項 mat 筏基與抗浮 v0.10，之後 rc、jt、fair、stl、brg、cw、wp、fin 共 9 項；照 3D平台/土建產檔程式/說明.md 流程做（含接力防撞規矩），開始前看每週用量 70% 上限。",
+   "text": "兒童未來館｜土建工序流程圖接力：第 8 項 mat 筏基與抗浮 v0.10 已完成（12/07 公司）。下一項第 9 項 rc 鋼筋混凝土結構 v0.11，之後 jt、fair、stl、brg、cw、wp、fin 共 8 項；照 3D平台/土建產檔程式/說明.md 流程（含接力防撞三條），開始前看每週用量 70% 上限。",
    "level": "info",
    "done": false
   }
  ],
  "unregistered": [],
- "generated": 1796587612969,
- "generated_text": "12/07 04:06",
- "host": "HP"
+ "generated": 1796590769189,
+ "generated_text": "12/07 04:59",
+ "host": "公司"
 }
