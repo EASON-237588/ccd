@@ -1045,8 +1045,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796539658000,
-   "last_msg": "共用記憶：加入「管理包刪掉的待辦不要問」（12/05 HP 使用者定），放進開工收工分類索引"
+   "last_ts": 1796553877000,
+   "last_msg": "共用記憶：會議記錄 App 自製計畫＋丟連結要逐段判斷（12/06 HP）"
   },
   {
    "exists": true,
@@ -1262,7 +1262,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796539833752,
- "generated_text": "12/06 14:50",
+ "generated": 1796554043866,
+ "generated_text": "12/06 18:47",
  "host": "HP"
 }
