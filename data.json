@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796577799000,
-   "last_msg": "共用記憶：待辦消失＝使用者勾掉、不要問；1207 收工記憶更正"
+   "last_ts": 1796579858000,
+   "last_msg": "待辦：土建工序流程圖接力進度更新到第 5 項已推、下一項第 6 項 mon"
   },
   {
    "exists": true,
@@ -1277,13 +1277,13 @@
    "done": false
   },
   {
-   "text": "兒童未來館｜土建工序流程圖接力暫停在第 4 項（v0.6 逆打工序已推）。下一項第 5 項 dewa 降水與解壓井 v0.7，之後 mon、ramp、mat、rc、jt、fair、stl、brg、cw、wp、fin 共 12 項；照 3D平台/土建產檔程式/說明.md 流程做，開始前看每週用量 70% 上限。",
+   "text": "兒童未來館｜土建工序流程圖接力中：第 5 項 dewa 降水與解壓井 v0.7 已推（12/07 HP）。下一項第 6 項 mon 捷運與鄰房監測 v0.8，之後 ramp、mat、rc、jt、fair、stl、brg、cw、wp、fin 共 11 項；照 3D平台/土建產檔程式/說明.md 流程做，開始前看每週用量 70% 上限。",
    "level": "info",
    "done": false
   }
  ],
  "unregistered": [],
- "generated": 1796577834761,
- "generated_text": "12/07 01:23",
+ "generated": 1796579866676,
+ "generated_text": "12/07 01:57",
  "host": "HP"
 }
