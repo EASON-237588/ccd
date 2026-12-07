@@ -957,10 +957,6 @@
    "notes": [
     {
      "level": "info",
-     "text": "處理服務：處理核心\\服務.py（埠 7802，開 http://127.0.0.1:7802 是手機配對條碼頁）。要先有 處理核心\\.venv（不進版控，新電腦要重裝 faster-whisper、nvidia-cublas-cu12、nvidia-cudnn-cu12、opencc-python-reimplemented、av<17）、設定.json，以及登入過的 Claude 命令列程式。HP 已開機自動啟動（12/06：開機啟動資料夾的「會議記錄App」捷徑，pythonw 不跳視窗；錯誤看 資料\\服務錯誤紀錄.txt）；還沒搬公司電腦；兩台同時跑會搶同一件。"
-    },
-    {
-     "level": "info",
      "text": "改手機頁面：改 手機版\\index.html、版本號加一，部署前先用 node 檢查整頁語法，再到 轉接站\\ 跑 npx wrangler deploy。轉接站是 Cloudflare Worker meeting-notes＋D1 meeting-notes。細節看共用記憶 meeting-notes-app-1206。"
     }
    ],
@@ -1065,8 +1061,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796600833000,
-   "last_msg": "待辦：兒童未來館土建工序流程圖第 14 項完成，下一項第 15 項 wp"
+   "last_ts": 1796605660000,
+   "last_msg": "待辦：兒童未來館土建工序流程圖 16 項全部完成、等總檢討；移除已勾的會議記錄App待辦"
   },
   {
    "exists": true,
@@ -1278,7 +1274,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796605160899,
- "generated_text": "12/07 08:59",
+ "generated": 1796605713799,
+ "generated_text": "12/07 09:08",
  "host": "HP"
 }
