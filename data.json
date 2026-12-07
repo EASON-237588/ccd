@@ -1037,8 +1037,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796606682000,
-   "last_msg": "技能同步副本自動更新（synced 70 檔，12/07 公司收工）"
+   "last_ts": 1796587558000,
+   "last_msg": "handoff-1207：土建工序流程圖進度更新到第 7 項 v0.9（下一項 mat v0.10）、加接力防撞提醒"
   },
   {
    "exists": true,
@@ -1274,7 +1274,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796606822720,
- "generated_text": "12/07 09:27",
- "host": "公司"
+ "generated": 1796608284031,
+ "generated_text": "12/07 09:51",
+ "host": "HP"
 }
