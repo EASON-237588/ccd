@@ -1061,8 +1061,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796605660000,
-   "last_msg": "待辦：兒童未來館土建工序流程圖 16 項全部完成、等總檢討；移除已勾的會議記錄App待辦"
+   "last_ts": 1796606156000,
+   "last_msg": "分享鎖作品表：兒童未來館土建工序流程圖改以 3D平台 為作品資料夾，收網頁＋土建語音資料夾"
   },
   {
    "exists": true,
@@ -1274,7 +1274,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796605713799,
- "generated_text": "12/07 09:08",
+ "generated": 1796606266016,
+ "generated_text": "12/07 09:17",
  "host": "HP"
 }
