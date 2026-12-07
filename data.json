@@ -1061,8 +1061,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796614203000,
-   "last_msg": "專案清單加入台泥結構總包工程（私人倉庫 tcc-structure-tender，HP 建立，分類公司案件與文件；兩條注意事項：圖說不進版控、倉庫須維持私人）"
+   "last_ts": 1796614627000,
+   "last_msg": "台泥結構總包工程注意事項：圖說正本改記雲端硬碟劉協交辦事項（三台都讀得到）；加土建工序流程圖開圖計畫待審一條"
   },
   {
    "exists": true,
@@ -1269,7 +1269,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796614213269,
- "generated_text": "12/07 11:30",
+ "generated": 1796614637573,
+ "generated_text": "12/07 11:37",
  "host": "HP"
 }
