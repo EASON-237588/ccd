@@ -1061,8 +1061,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796608969000,
-   "last_msg": "待辦：使用者刪掉兒童未來館土建工序流程圖「16 項完成等總檢討」那條（11→10 條、專案 47 不變）；收工記憶補記"
+   "last_ts": 1796614203000,
+   "last_msg": "專案清單加入台泥結構總包工程（私人倉庫 tcc-structure-tender，HP 建立，分類公司案件與文件；兩條注意事項：圖說不進版控、倉庫須維持私人）"
   },
   {
    "exists": true,
@@ -1269,7 +1269,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796609029475,
- "generated_text": "12/07 10:03",
+ "generated": 1796614213269,
+ "generated_text": "12/07 11:30",
  "host": "HP"
 }
