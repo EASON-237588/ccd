@@ -1061,8 +1061,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796606685000,
-   "last_msg": "共用記憶：1207 公司收工紀錄、流程圖轉 Word 定案格式、無頭 Chrome 高倍率截圖缺圖層改軟體繪圖；三個分類索引各加一條"
+   "last_ts": 1796608368000,
+   "last_msg": "共用記憶索引：分享鎖單檔上限那行移到說明文字下面、與其他條目同區"
   },
   {
    "exists": true,
@@ -1274,7 +1274,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796608284031,
- "generated_text": "12/07 09:51",
+ "generated": 1796608471225,
+ "generated_text": "12/07 09:54",
  "host": "HP"
 }
