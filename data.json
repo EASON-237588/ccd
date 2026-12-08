@@ -1037,8 +1037,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796654188000,
-   "last_msg": "tcc-civil-flow-ops 更新到 18 項全部完成 v0.19、只剩總檢討（做法、落差 129 筆、晚上踩坑）；新增 handoff-1207b（12/07 晚上 HP 交接）"
+   "last_ts": 1796689177000,
+   "last_msg": "全域規矩新增：對話標題前面註記電腦（華碩／公司／HP），12/08 公司"
   },
   {
    "exists": true,
@@ -1279,7 +1279,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796681482255,
- "generated_text": "12/08 06:11",
- "host": "公司"
+ "generated": 1796689573300,
+ "generated_text": "12/08 08:26",
+ "host": "HP"
 }
