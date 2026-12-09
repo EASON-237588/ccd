@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796813236000,
-   "last_msg": "開工規矩：12/09 起 HP 開工不跑期貨趨勢與台股（使用者定，華碩、公司照跑）"
+   "last_ts": 1796816793000,
+   "last_msg": "甲30浮動：加上防止多開（已有一份在跑就直接結束、不抓資料）"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796815369248,
- "generated_text": "12/09 19:22",
+ "generated": 1796816851522,
+ "generated_text": "12/09 19:47",
  "host": "HP"
 }
