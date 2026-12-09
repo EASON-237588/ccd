@@ -958,6 +958,10 @@
     {
      "level": "info",
      "text": "改手機頁面：改 手機版\\index.html、版本號加一，部署前先用 node 檢查整頁語法，再到 轉接站\\ 跑 npx wrangler deploy。轉接站是 Cloudflare Worker meeting-notes＋D1 meeting-notes。細節看共用記憶 meeting-notes-app-1206。"
+    },
+    {
+     "level": "warn",
+     "text": "12/09：轉文字不要用熱詞（hotwords）——實測整段漏內容、亂編、慢 4～5 倍；起始提示不接前文時只對頭 30 秒有效，工地錯字交給彙整指示的同音字對照改正。分享鈕＝整份總結版去掉「彙整時的註記」（手機版 0.2.5）。"
     }
    ],
    "machine": "共用",
@@ -1037,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796776321000,
-   "last_msg": "台泥接力技能：補 12/09 撞車教訓與防撞規則（主對話排棒時子對話不接下一項）"
+   "last_ts": 1796738278000,
+   "last_msg": "台泥技能：補 12/08 晚 3D 工作開圖計畫表現況，12/09 先校對不直接建模"
   },
   {
    "exists": true,
@@ -1211,8 +1215,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796602217000,
-   "last_msg": "轉接站改成公司主力、HP 備援：每台一把電腦金鑰，搶件防重複"
+   "last_ts": 1796780395000,
+   "last_msg": "會議記錄品質改善與分享改全文（手機版 0.2.5）"
   }
  ],
  "todos": [
@@ -1279,7 +1283,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796776504300,
- "generated_text": "12/09 08:35",
- "host": "HP"
+ "generated": 1796780431573,
+ "generated_text": "12/09 09:40",
+ "host": "公司"
 }
