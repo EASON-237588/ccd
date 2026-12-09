@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796781060000,
-   "last_msg": "技能同步副本自動更新（收工技能改由外掛提供、副本移除；skill-creator 更新；12/09 公司收工）"
+   "last_ts": 1796813241000,
+   "last_msg": "開工流程：第 3、4 步在 HP 不跑（12/09 使用者定 HP 開工不處理期貨和台股）"
   },
   {
    "exists": true,
@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796808817000,
-   "last_msg": "共用記憶：管理包啟動會用本機舊檔蓋掉分享鎖上傳版（1209 台泥流程圖 v0.24）"
+   "last_ts": 1796813236000,
+   "last_msg": "開工規矩：12/09 起 HP 開工不跑期貨趨勢與台股（使用者定，華碩、公司照跑）"
   },
   {
    "exists": true,
@@ -1288,7 +1288,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796812959211,
- "generated_text": "12/09 18:42",
+ "generated": 1796813336581,
+ "generated_text": "12/09 18:48",
  "host": "HP"
 }
