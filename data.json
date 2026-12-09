@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796776321000,
-   "last_msg": "台泥接力技能：補 12/09 撞車教訓與防撞規則（主對話排棒時子對話不接下一項）"
+   "last_ts": 1796781060000,
+   "last_msg": "技能同步副本自動更新（收工技能改由外掛提供、副本移除；skill-creator 更新；12/09 公司收工）"
   },
   {
    "exists": true,
@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796807574000,
-   "last_msg": "台泥 3D 不做手機版、最後轉 4K 影片：共用記憶與待辦更新"
+   "last_ts": 1796807716000,
+   "last_msg": "共用記憶：12/09 HP 收工紀錄"
   },
   {
    "exists": true,
@@ -1215,8 +1215,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796602217000,
-   "last_msg": "轉接站改成公司主力、HP 備援：每台一把電腦金鑰，搶件防重複"
+   "last_ts": 1796780628000,
+   "last_msg": "手機版 0.2.6：版本號移到首頁上傳鈕下方（使用者指定位置）"
   }
  ],
  "todos": [
@@ -1288,7 +1288,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796807637898,
- "generated_text": "12/09 17:13",
+ "generated": 1796807825578,
+ "generated_text": "12/09 17:17",
  "host": "HP"
 }
