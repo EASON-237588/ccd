@@ -1037,8 +1037,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796738278000,
-   "last_msg": "台泥技能：補 12/08 晚 3D 工作開圖計畫表現況，12/09 先校對不直接建模"
+   "last_ts": 1796776321000,
+   "last_msg": "台泥接力技能：補 12/09 撞車教訓與防撞規則（主對話排棒時子對話不接下一項）"
   },
   {
    "exists": true,
@@ -1279,7 +1279,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796775348747,
- "generated_text": "12/09 08:15",
- "host": "公司"
+ "generated": 1796776504300,
+ "generated_text": "12/09 08:35",
+ "host": "HP"
 }
