@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796807716000,
-   "last_msg": "共用記憶：12/09 HP 收工紀錄"
+   "last_ts": 1796808817000,
+   "last_msg": "共用記憶：管理包啟動會用本機舊檔蓋掉分享鎖上傳版（1209 台泥流程圖 v0.24）"
   },
   {
    "exists": true,
@@ -1288,7 +1288,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796807825578,
- "generated_text": "12/09 17:17",
+ "generated": 1796812959211,
+ "generated_text": "12/09 18:42",
  "host": "HP"
 }
