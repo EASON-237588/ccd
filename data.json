@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796780632000,
-   "last_msg": "會議記錄App：12/08 重做上手機、0.2.6 版本號位置（共用記憶）"
+   "last_ts": 1796780949000,
+   "last_msg": "會議記錄App：長官認可 12/09 新版，之後往更完整改（共用記憶）"
   },
   {
    "exists": true,
@@ -1283,7 +1283,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796780800432,
- "generated_text": "12/09 09:46",
+ "generated": 1796780984781,
+ "generated_text": "12/09 09:49",
  "host": "公司"
 }
