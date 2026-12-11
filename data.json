@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796941097000,
-   "last_msg": "新增 handoff-1211：台泥現況 3D 0.74 景觀鋪面交接與待決定四件事"
+   "last_ts": 1796956202000,
+   "last_msg": "project-hub-ops 開工第 1 之一步：讀鐵律兩節外，另整份讀 3D設計規範（12/11 使用者定，鐵律第 50 條）"
   },
   {
    "exists": true,
@@ -1278,7 +1278,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796956086378,
- "generated_text": "12/11 10:28",
+ "generated": 1796956273175,
+ "generated_text": "12/11 10:31",
  "host": "HP"
 }
