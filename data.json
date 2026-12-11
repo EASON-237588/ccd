@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1796981201000,
-   "last_msg": "1211 傍晚 HP 收工紀錄：台泥現況 3D 0.76～0.82 全推、後續四項待辦、土建流程圖簡報兩份未提交、子對話完成要主動回報主對話"
+   "last_ts": 1796981345000,
+   "last_msg": "1211 傍晚 HP 收工紀錄更正：土建流程圖兩份簡報收工後已推（台泥 eebeb5e）"
   },
   {
    "exists": true,
@@ -1313,7 +1313,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796981206449,
- "generated_text": "12/11 17:26",
+ "generated": 1796992885792,
+ "generated_text": "12/11 20:41",
  "host": "HP"
 }
