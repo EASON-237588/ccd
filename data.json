@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796956202000,
-   "last_msg": "project-hub-ops 開工第 1 之一步：讀鐵律兩節外，另整份讀 3D設計規範（12/11 使用者定，鐵律第 50 條）"
+   "last_ts": 1796967714000,
+   "last_msg": "對話標題規矩加主子：主對話標【HP主】、子對話標【HP子】（2026-12-11 使用者定）"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1796967455139,
- "generated_text": "12/11 13:37",
+ "generated": 1796967824582,
+ "generated_text": "12/11 13:43",
  "host": "HP"
 }
