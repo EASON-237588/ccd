@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797242194000,
-   "last_msg": "共用記憶：兒童未來館 12/14 查證第 4、5 次更正公告與截標時間"
+   "last_ts": 1797244155000,
+   "last_msg": "監督放行紀錄：12/14 晚公司期貨與台股實際紀錄"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797242298988,
- "generated_text": "12/14 17:58",
+ "generated": 1797244198433,
+ "generated_text": "12/14 18:29",
  "host": "公司"
 }
