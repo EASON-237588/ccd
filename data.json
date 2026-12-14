@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797209622000,
-   "last_msg": "補 12/14 監督放行紀錄：兒童未來館 13 版影片腳本分析第 3 版"
+   "last_ts": 1797215303000,
+   "last_msg": "新增彰基 3D 卡片與共用記憶，轉 HP 接手；監督退件紀錄一筆"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797211536223,
- "generated_text": "12/14 09:25",
+ "generated": 1797215349832,
+ "generated_text": "12/14 10:29",
  "host": "公司"
 }
