@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797288187000,
-   "last_msg": "監督放行紀錄：更正 12/15 上推放行時間為 06:42"
+   "last_ts": 1797308412000,
+   "last_msg": "共用記憶：換棒不准一直叫使用者點卡片（12/15 HP，使用者「一直吵我」）"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797305345071,
- "generated_text": "12/15 11:29",
+ "generated": 1797308449489,
+ "generated_text": "12/15 12:20",
  "host": "HP"
 }
