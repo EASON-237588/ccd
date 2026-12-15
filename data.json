@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797304856000,
-   "last_msg": "背景用量表外掛 context-meter 0.5.0：拿掉工作小組，只留用量與背景資訊"
+   "last_ts": 1797305261000,
+   "last_msg": "背景用量表外掛 context-meter 0.5.1：下面的明細照 0.2.0 補回"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797304976475,
- "generated_text": "12/15 11:22",
+ "generated": 1797305345071,
+ "generated_text": "12/15 11:29",
  "host": "HP"
 }
