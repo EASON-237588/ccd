@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797293352000,
-   "last_msg": "共用記憶：CAD 轉 3D 通用化副線交接筆記（分支 cad3d-generic-wip 5495446）"
+   "last_ts": 1797295013000,
+   "last_msg": "監督放行紀錄：12/15 公司開工期貨實際紀錄"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797294070278,
- "generated_text": "12/15 08:21",
+ "generated": 1797295163434,
+ "generated_text": "12/15 08:39",
  "host": "公司"
 }
