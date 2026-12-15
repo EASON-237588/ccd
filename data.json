@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797324696000,
-   "last_msg": "全域規矩：一案一個側邊欄分區（12/15 HP 使用者定，三台通用）"
+   "last_ts": 1797325640000,
+   "last_msg": "新技能 flow-diagram-voice-animation：流程圖補語音、念到哪亮到哪、明顯動畫、混合組頁與分享上鎖（12/15 HP 彰基第 6 項實測，監督放行）"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797325444103,
- "generated_text": "12/15 17:04",
+ "generated": 1797325814122,
+ "generated_text": "12/15 17:10",
  "host": "HP"
 }
