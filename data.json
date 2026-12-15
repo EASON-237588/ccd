@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797251749000,
-   "last_msg": "全域規矩：主線標題圖案依電腦分，華碩 🔵、公司 🟢、HP 🌸（12/14 使用者定，監督已放行）"
+   "last_ts": 1797292208000,
+   "last_msg": "新技能 cad-to-3d-web：CAD 平面圖直接轉 3D 網頁底稿（柱樑板牆、門窗、機電）"
   },
   {
    "exists": true,
@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797288187000,
-   "last_msg": "監督放行紀錄：更正 12/15 上推放行時間為 06:42"
+   "last_ts": 1797292237000,
+   "last_msg": "監督放行紀錄：12/15 華碩 cad-to-3d-web 技能附條件放行；補提交 12/14 20:54 網路監測那筆"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797288341649,
- "generated_text": "12/15 06:45",
- "host": "HP"
+ "generated": 1797292973074,
+ "generated_text": "12/15 08:02",
+ "host": "公司"
 }
