@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797292208000,
-   "last_msg": "新技能 cad-to-3d-web：CAD 平面圖直接轉 3D 網頁底稿（柱樑板牆、門窗、機電）"
+   "last_ts": 1797297758000,
+   "last_msg": "接續清單 handoff-1215：補工作小組構想檔位置"
   },
   {
    "exists": true,
@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797295013000,
-   "last_msg": "監督放行紀錄：12/15 公司開工期貨實際紀錄"
+   "last_ts": 1797288187000,
+   "last_msg": "監督放行紀錄：更正 12/15 上推放行時間為 06:42"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797295163434,
- "generated_text": "12/15 08:39",
- "host": "公司"
+ "generated": 1797297836050,
+ "generated_text": "12/15 09:23",
+ "host": "HP"
 }
