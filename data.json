@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797308412000,
-   "last_msg": "共用記憶：換棒不准一直叫使用者點卡片（12/15 HP，使用者「一直吵我」）"
+   "last_ts": 1797308816000,
+   "last_msg": "換對話門檻從六成（副線、監督 55%）改成 85%（12/15 使用者選）"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797308449489,
- "generated_text": "12/15 12:20",
+ "generated": 1797308832802,
+ "generated_text": "12/15 12:27",
  "host": "HP"
 }
