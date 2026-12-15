@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797303129000,
-   "last_msg": "背景用量表外掛 context-meter 升級到 0.4.0（工作小組面板）"
+   "last_ts": 1797304195000,
+   "last_msg": "背景用量表外掛 context-meter 0.4.1：組名改 2D／3D、併組與拿掉英文"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797303142648,
- "generated_text": "12/15 10:52",
+ "generated": 1797304241955,
+ "generated_text": "12/15 11:10",
  "host": "HP"
 }
