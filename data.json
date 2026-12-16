@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797420614000,
-   "last_msg": "分享鎖：彰基即時3D網頁版加整合3D頁（zh.html）"
+   "last_ts": 1797464867000,
+   "last_msg": "監督放行紀錄更新（彰基 12/16～12/17）"
   },
   {
    "exists": true,
@@ -1139,8 +1139,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797308831000,
-   "last_msg": "換對話門檻從六成（副線、監督 55%）改成 85%（12/15 使用者選）"
+   "last_ts": 1797464861000,
+   "last_msg": "工作小組書稿草案上推"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797420632514,
- "generated_text": "12/16 19:30",
+ "generated": 1797464875346,
+ "generated_text": "12/17 07:47",
  "host": "HP"
 }
