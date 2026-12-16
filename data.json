@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797325640000,
-   "last_msg": "新技能 flow-diagram-voice-animation：流程圖補語音、念到哪亮到哪、明顯動畫、混合組頁與分享上鎖（12/15 HP 彰基第 6 項實測，監督放行）"
+   "last_ts": 1797332669000,
+   "last_msg": "project-hub-ops：開工流程加入「側邊欄分區」步驟（一案一個分區，主線與監督放進當天分區）"
   },
   {
    "exists": true,
@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797325269000,
-   "last_msg": "分享鎖：彰基 v1.6 土建、機電、整合三頁流程圖加上傳版與自己用網址，彰基卡片加作品清單；一併收入即時3D網頁版（zj-live3d）的登記"
+   "last_ts": 1797381757000,
+   "last_msg": "監督放行紀錄：12/16 HP 開工同步放行（接上最新、共用記憶補進共用）"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797325814122,
- "generated_text": "12/15 17:10",
+ "generated": 1797381829047,
+ "generated_text": "12/16 08:43",
  "host": "HP"
 }
