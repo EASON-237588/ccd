@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797390739000,
-   "last_msg": "全域規矩加一條：正在執行的主線標題加紅點「🔴執行中」、換棒跟著移（12/16 HP 使用者定，三台通用，開工監督放行）"
+   "last_ts": 1797401298000,
+   "last_msg": "cad-to-3d-web 加「快狠準」目標與一律用監督技能審；新技能 cad-to-3d-supervise（七組對照＋疊圖監督程式，12/15 HP 彰基三樓實測）"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797401202198,
- "generated_text": "12/16 14:06",
+ "generated": 1797401387751,
+ "generated_text": "12/16 14:09",
  "host": "HP"
 }
