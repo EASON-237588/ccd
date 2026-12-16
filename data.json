@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797381547000,
-   "last_msg": "監督放行紀錄：更正 12/16 放行時間為 08:37（監督自報的 09:08 是推估）"
+   "last_ts": 1797395751000,
+   "last_msg": "分享鎖：彰基三份流程圖上傳版補齊語音清單"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797395100960,
- "generated_text": "12/16 12:25",
+ "generated": 1797395828040,
+ "generated_text": "12/16 12:37",
  "host": "公司"
 }
