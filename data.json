@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797478531000,
-   "last_msg": "監督放行紀錄：12/17 公司 期貨趨勢 v1.71.0 🔥 分頁放行"
+   "last_ts": 1797478950000,
+   "last_msg": "監督放行紀錄：12/17 公司 期貨趨勢 v1.71.1 進度條修正放行"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797478907970,
- "generated_text": "12/17 11:41",
+ "generated": 1797479094302,
+ "generated_text": "12/17 11:44",
  "host": "公司"
 }
