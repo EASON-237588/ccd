@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797512772000,
-   "last_msg": "技能：handoff-1217 彰基 HP 交華碩接手"
+   "last_ts": 1797512981000,
+   "last_msg": "技能 handoff-1217：寫明 mx 原本是哪一版"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797512904552,
- "generated_text": "12/17 21:08",
+ "generated": 1797513090076,
+ "generated_text": "12/17 21:11",
  "host": "HP"
 }
