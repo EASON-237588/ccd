@@ -977,7 +977,7 @@
   {
    "exists": true,
    "git": true,
-   "ver": "v1.71.1"
+   "ver": "v1.70.0"
   },
   {
    "exists": true,
@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797402299000,
-   "last_msg": "新增接續技能 handoff-1216：12/16 HP 彰基階段三建模全部放行、定版總表、下午第 5 棒做總流程第 11 項（監督 14:26 放行）"
+   "last_ts": 1797474366000,
+   "last_msg": "全域規矩：側邊欄整理補「審完沒問題再封存」（12/17 HP 使用者更正）"
   },
   {
    "exists": true,
@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797478950000,
-   "last_msg": "監督放行紀錄：12/17 公司 期貨趨勢 v1.71.1 進度條修正放行"
+   "last_ts": 1797474371000,
+   "last_msg": "共用記憶：側邊欄整理補「審完沒問題再封存」＋監督放行紀錄"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797479094302,
- "generated_text": "12/17 11:44",
- "host": "公司"
+ "generated": 1797485948654,
+ "generated_text": "12/17 13:39",
+ "host": "HP"
 }
