@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797464867000,
-   "last_msg": "監督放行紀錄更新（彰基 12/16～12/17）"
+   "last_ts": 1797478531000,
+   "last_msg": "監督放行紀錄：12/17 公司 期貨趨勢 v1.71.0 🔥 分頁放行"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797478169284,
- "generated_text": "12/17 11:29",
+ "generated": 1797478538843,
+ "generated_text": "12/17 11:35",
  "host": "公司"
 }
