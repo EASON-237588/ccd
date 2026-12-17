@@ -977,7 +977,7 @@
   {
    "exists": true,
    "git": true,
-   "ver": "v1.70.0"
+   "ver": "v1.71.1"
   },
   {
    "exists": true,
@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797474371000,
-   "last_msg": "共用記憶：側邊欄整理補「審完沒問題再封存」＋監督放行紀錄"
+   "last_ts": 1797478950000,
+   "last_msg": "監督放行紀錄：12/17 公司 期貨趨勢 v1.71.1 進度條修正放行"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797485948654,
- "generated_text": "12/17 13:39",
+ "generated": 1797486317821,
+ "generated_text": "12/17 13:45",
  "host": "HP"
 }
