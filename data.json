@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797596811000,
-   "last_msg": "全域規矩：右邊分割視窗做完的格子一定要關掉（被擋就下次再關）"
+   "last_ts": 1797610173000,
+   "last_msg": "接續技能 handoff-1219：華碩彰基三模型比對與今天驗證 C 方案"
   },
   {
    "exists": true,
@@ -1215,8 +1215,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1796780628000,
-   "last_msg": "手機版 0.2.6：版本號移到首頁上傳鈕下方（使用者指定位置）"
+   "last_ts": 1797600505000,
+   "last_msg": "手機版 0.2.7：女娃換成使用者原創全身圖（坐在草坡上），錄音中左右小搖晃"
   }
  ],
  "todos": [
@@ -1278,7 +1278,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797635054414,
- "generated_text": "12/19 07:04",
+ "generated": 1797635240168,
+ "generated_text": "12/19 07:07",
  "host": "HP"
 }
