@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797567327000,
-   "last_msg": "共用記憶：語音誤字補彰基三組（整體位移＝整體衛浴、女外牆＝外牆、如沒結合＝沒有結合）"
+   "last_ts": 1797569397000,
+   "last_msg": "共用記憶：授權自動換棒時先開好待命下一棒（12/18 HP 彰基）"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797567339324,
- "generated_text": "12/18 12:15",
+ "generated": 1797569528904,
+ "generated_text": "12/18 12:52",
  "host": "HP"
 }
