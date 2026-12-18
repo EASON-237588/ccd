@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797582719000,
-   "last_msg": "接續技能 handoff-1218b：彰基 1.75、組版權、標準層公版報告"
+   "last_ts": 1797596811000,
+   "last_msg": "全域規矩：右邊分割視窗做完的格子一定要關掉（被擋就下次再關）"
   },
   {
    "exists": true,
@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797582714000,
-   "last_msg": "共用記憶：1218 下午 HP 收工、組版權登記檔、說還在想不准再問"
+   "last_ts": 1797596816000,
+   "last_msg": "共用記憶：分割視窗做完的格子一定要關掉（被擋就下次再關）"
   },
   {
    "exists": true,
@@ -1273,7 +1273,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797582829819,
- "generated_text": "12/18 16:33",
+ "generated": 1797596839508,
+ "generated_text": "12/18 20:27",
  "host": "HP"
 }
