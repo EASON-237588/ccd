@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797843939000,
-   "last_msg": "電腦筆記：四份分析連結前加日期"
+   "last_ts": 1797844713000,
+   "last_msg": "電腦筆記：五份分析連結調整順序"
   },
   {
    "exists": true,
@@ -1139,8 +1139,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797843936000,
-   "last_msg": "四份製作分析標題前加日期"
+   "last_ts": 1797844618000,
+   "last_msg": "1.1.144：新增樓層技法製作分析"
   },
   {
    "exists": true,
@@ -1298,7 +1298,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797843983730,
- "generated_text": "12/21 17:06",
+ "generated": 1797844720656,
+ "generated_text": "12/21 17:18",
  "host": "HP"
 }
