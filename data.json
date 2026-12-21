@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797844713000,
-   "last_msg": "電腦筆記：五份分析連結調整順序"
+   "last_ts": 1797845019000,
+   "last_msg": "電腦筆記：加企劃書機電專章製作分析連結"
   },
   {
    "exists": true,
@@ -1139,8 +1139,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797844618000,
-   "last_msg": "1.1.144：新增樓層技法製作分析"
+   "last_ts": 1797845015000,
+   "last_msg": "1.1.145：新增企劃書機電專章製作分析"
   },
   {
    "exists": true,
@@ -1298,7 +1298,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797844720656,
- "generated_text": "12/21 17:18",
+ "generated": 1797845089289,
+ "generated_text": "12/21 17:24",
  "host": "HP"
 }
