@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797815421000,
-   "last_msg": "期貨趨勢：台指 900/49 翻向警報已設好並測過，勾掉待辦"
+   "last_ts": 1797818660000,
+   "last_msg": "新增電腦筆記：右邊背景資訊面板下半部顯示，三台共用"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797815509565,
- "generated_text": "12/21 09:11",
+ "generated": 1797818791676,
+ "generated_text": "12/21 10:06",
  "host": "HP"
 }
