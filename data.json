@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797827164000,
-   "last_msg": "監督放行紀錄：彰基 2.33 語音拆檔上傳修正放行"
+   "last_ts": 1797831382000,
+   "last_msg": "監督放行紀錄：彰基 2.34 逐日動畫放行"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797827186209,
- "generated_text": "12/21 12:26",
+ "generated": 1797831558328,
+ "generated_text": "12/21 13:39",
  "host": "HP"
 }
