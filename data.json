@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797819655000,
-   "last_msg": "新增外掛資料夾：背景資訊＋電腦筆記面板（context-meter 0.6.3），三台從管理包安裝"
+   "last_ts": 1797826894000,
+   "last_msg": "分享鎖作品表：彰基即時網頁加語音另檔 zh_voice.js、版本檔改最後上傳"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797819710068,
- "generated_text": "12/21 10:21",
+ "generated": 1797827000241,
+ "generated_text": "12/21 12:23",
  "host": "HP"
 }
