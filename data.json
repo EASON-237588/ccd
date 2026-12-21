@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797811713000,
-   "last_msg": "CAD 轉 3D 技能：沒有 AutoCAD 的電腦改用 progeCAD 轉圖（12/15 公司，監督 08:45 複審放行）"
+   "last_ts": 1797838643000,
+   "last_msg": "全域規矩：廢止主線收右邊側欄，改成三台都要有電腦筆記面板"
   },
   {
    "exists": true,
@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797833637000,
-   "last_msg": "監督放行紀錄：彰基 2.35 預熱外牆放行"
+   "last_ts": 1797838566000,
+   "last_msg": "開工自查：比對背景資訊面板兩份版本；外掛說明補三台怎麼拿到新版"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797833751183,
- "generated_text": "12/21 14:15",
+ "generated": 1797838676055,
+ "generated_text": "12/21 15:37",
  "host": "HP"
 }
