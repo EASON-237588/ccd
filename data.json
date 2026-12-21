@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797843522000,
-   "last_msg": "電腦筆記：加機電系統製作分析連結"
+   "last_ts": 1797843939000,
+   "last_msg": "電腦筆記：四份分析連結前加日期"
   },
   {
    "exists": true,
@@ -1139,8 +1139,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797843519000,
-   "last_msg": "1.1.142：新增機電系統製作分析（待補）"
+   "last_ts": 1797843936000,
+   "last_msg": "四份製作分析標題前加日期"
   },
   {
    "exists": true,
@@ -1298,7 +1298,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797843614941,
- "generated_text": "12/21 17:00",
+ "generated": 1797843983730,
+ "generated_text": "12/21 17:06",
  "host": "HP"
 }
