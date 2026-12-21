@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797826894000,
-   "last_msg": "分享鎖作品表：彰基即時網頁加語音另檔 zh_voice.js、版本檔改最後上傳"
+   "last_ts": 1797827164000,
+   "last_msg": "監督放行紀錄：彰基 2.33 語音拆檔上傳修正放行"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797827000241,
- "generated_text": "12/21 12:23",
+ "generated": 1797827186209,
+ "generated_text": "12/21 12:26",
  "host": "HP"
 }
