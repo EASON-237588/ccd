@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797770044000,
-   "last_msg": "開工流程：不列、不催待辦（使用者 12/20 再次交代）"
+   "last_ts": 1797811713000,
+   "last_msg": "CAD 轉 3D 技能：沒有 AutoCAD 的電腦改用 progeCAD 轉圖（12/15 公司，監督 08:45 複審放行）"
   },
   {
    "exists": true,
@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797811629000,
-   "last_msg": "收工記憶：HP 12/21 開工同步、策略資金試算、翻向警報待辦（HP）"
+   "last_ts": 1797811798000,
+   "last_msg": "收工記憶：公司 12/21 早上（BIM 元件庫上雲端放行、補推 CAD 轉 3D progeCAD、全域規矩補三條）"
   },
   {
    "exists": true,
@@ -1139,8 +1139,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797769817000,
-   "last_msg": "1.1.116：分專業爆炸圖納入表現技法"
+   "last_ts": 1797785616000,
+   "last_msg": "1.1.140：雲端元件複製完成（16,920 個檔到齊、大小相同，56.22 GB）"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797811857410,
- "generated_text": "12/21 08:10",
+ "generated": 1797812225447,
+ "generated_text": "12/21 08:17",
  "host": "HP"
 }
