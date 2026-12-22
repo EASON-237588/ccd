@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797930935000,
-   "last_msg": "電腦筆記：文件名稱「分析」改成「流程」，外觀驗收補上流程"
+   "last_ts": 1797931116000,
+   "last_msg": "電腦筆記：企劃書機電專章製作流程改名為計畫書製作流程"
   },
   {
    "exists": true,
@@ -1303,7 +1303,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797931083541,
- "generated_text": "12/22 17:18",
+ "generated": 1797931270477,
+ "generated_text": "12/22 17:21",
  "host": "HP"
 }
