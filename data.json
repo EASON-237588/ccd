@@ -1139,8 +1139,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797909093000,
-   "last_msg": "1.1.148：新增竣工渲染技法分析、大樓外牆建模分析（彰基 2.48 實做）"
+   "last_ts": 1797909470000,
+   "last_msg": "1.1.149：收進竣工渲染程式"
   },
   {
    "exists": true,
@@ -1303,7 +1303,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797909288046,
- "generated_text": "12/22 11:14",
+ "generated": 1797909474345,
+ "generated_text": "12/22 11:17",
  "host": "公司"
 }
