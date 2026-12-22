@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797858496000,
-   "last_msg": "分享鎖自動更新：線上是別台較新的版本就不自動覆蓋"
+   "last_ts": 1797903786000,
+   "last_msg": "電腦筆記：加外觀驗收連結"
   },
   {
    "exists": true,
@@ -1139,8 +1139,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797845177000,
-   "last_msg": "1.1.146：新增製作分析追蹤表"
+   "last_ts": 1797903815000,
+   "last_msg": "說明：補 1.1.147 版本紀錄"
   },
   {
    "exists": true,
@@ -1303,7 +1303,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797858610646,
- "generated_text": "12/21 21:10",
- "host": "公司"
+ "generated": 1797903867307,
+ "generated_text": "12/22 09:44",
+ "host": "HP"
 }
