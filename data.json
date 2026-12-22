@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797903786000,
-   "last_msg": "電腦筆記：加外觀驗收連結"
+   "last_ts": 1797903880000,
+   "last_msg": "電腦筆記：外觀驗收補日期"
   },
   {
    "exists": true,
@@ -1303,7 +1303,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797903867307,
- "generated_text": "12/22 09:44",
+ "generated": 1797904053396,
+ "generated_text": "12/22 09:47",
  "host": "HP"
 }
