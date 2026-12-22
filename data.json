@@ -977,7 +977,7 @@
   {
    "exists": true,
    "git": true,
-   "ver": "v1.71.1"
+   "ver": "v1.71.2"
   },
   {
    "exists": true,
@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797911726000,
-   "last_msg": "收工記憶：12/22 上午公司（彰基 2.48 外牆、渲染與外牆分析、渲染程式）"
+   "last_ts": 1797903880000,
+   "last_msg": "電腦筆記：外觀驗收補日期"
   },
   {
    "exists": true,
@@ -1139,8 +1139,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797909470000,
-   "last_msg": "1.1.149：收進竣工渲染程式"
+   "last_ts": 1797903815000,
+   "last_msg": "說明：補 1.1.147 版本紀錄"
   },
   {
    "exists": true,
@@ -1303,7 +1303,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797911853340,
- "generated_text": "12/22 11:57",
- "host": "公司"
+ "generated": 1797918658318,
+ "generated_text": "12/22 13:50",
+ "host": "HP"
 }
