@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797929069000,
-   "last_msg": "共用記憶：會議記錄App 線上換回 0.2.7，0.2.8 留存未上線"
+   "last_ts": 1797930935000,
+   "last_msg": "電腦筆記：文件名稱「分析」改成「流程」，外觀驗收補上流程"
   },
   {
    "exists": true,
@@ -1139,8 +1139,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1797903815000,
-   "last_msg": "說明：補 1.1.147 版本紀錄"
+   "last_ts": 1797909470000,
+   "last_msg": "1.1.149：收進竣工渲染程式"
   },
   {
    "exists": true,
@@ -1303,7 +1303,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797929074901,
- "generated_text": "12/22 16:44",
+ "generated": 1797931083541,
+ "generated_text": "12/22 17:18",
  "host": "HP"
 }
