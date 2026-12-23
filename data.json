@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797998846000,
-   "last_msg": "電腦筆記：「克勞德想翹家.....」改成有日期的連結，點了看完整內容"
+   "last_ts": 1797999042000,
+   "last_msg": "收工記憶：公司 12/23 補技能 cloud-drive-cleanup 與關機"
   },
   {
    "exists": true,
@@ -1303,7 +1303,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797998959439,
- "generated_text": "12/23 12:09",
- "host": "公司"
+ "generated": 1798017859382,
+ "generated_text": "12/23 17:24",
+ "host": "HP"
 }
