@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1797984344000,
-   "last_msg": "共用記憶：期貨分類索引補上 TV 860 版面那一行（HP 12/22 推了檔案但漏列索引）"
+   "last_ts": 1797996487000,
+   "last_msg": "收工記憶：公司 12/23 上午（換機準備，公司資料搬上雲端、清 157.8 GB，三個資料夾改連雲端）"
   },
   {
    "exists": true,
@@ -1303,7 +1303,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1797984533130,
- "generated_text": "12/23 08:08",
- "host": "HP"
+ "generated": 1797996593603,
+ "generated_text": "12/23 11:29",
+ "host": "公司"
 }
