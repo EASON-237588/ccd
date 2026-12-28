@@ -977,7 +977,7 @@
   {
    "exists": true,
    "git": true,
-   "ver": "v1.72.0"
+   "ver": "v1.73.0"
   },
   {
    "exists": true,
@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1798441210000,
-   "last_msg": "期貨趨勢績效表：綜合評分（名次＋篩選）說明與開工程式同步"
+   "last_ts": 1798441400000,
+   "last_msg": "期貨趨勢 v1.73.0：格子順序也照綜合評分"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798441272582,
- "generated_text": "12/28 15:01",
+ "generated": 1798441458309,
+ "generated_text": "12/28 15:04",
  "host": "HP"
 }
