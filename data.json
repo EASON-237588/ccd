@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1798438111000,
-   "last_msg": "共用記憶：推播只剩期貨趨勢版台指 900/49，TradingView 那則停用；浮動小工具說明同步更新"
+   "last_ts": 1798438590000,
+   "last_msg": "共用記憶：網頁台指 11/17～12/21 報價已補回，更正成績偏高的說法"
   },
   {
    "exists": true,
@@ -1299,7 +1299,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798438137212,
- "generated_text": "12/28 14:08",
+ "generated": 1798438687195,
+ "generated_text": "12/28 14:18",
  "host": "HP"
 }
