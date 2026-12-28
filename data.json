@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1798348262000,
-   "last_msg": "待辦與共用記憶：台指 900/49 優化版列為長期觀察策略（華碩 12/27）"
+   "last_ts": 1798438111000,
+   "last_msg": "共用記憶：推播只剩期貨趨勢版台指 900/49，TradingView 那則停用；浮動小工具說明同步更新"
   },
   {
    "exists": true,
@@ -1299,7 +1299,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798416123412,
- "generated_text": "12/28 08:02",
+ "generated": 1798438137212,
+ "generated_text": "12/28 14:08",
  "host": "HP"
 }
