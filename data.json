@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1798438687000,
-   "last_msg": "開工加一步：順便補台指報價（三台都做，使用者 2026-12-28 定）"
+   "last_ts": 1798439241000,
+   "last_msg": "彰基即時 3D 自用網址換成現在有效的那條（舊的 12/23 已刪除，打開是空白頁）"
   },
   {
    "exists": true,
@@ -1299,7 +1299,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798438881614,
- "generated_text": "12/28 14:21",
+ "generated": 1798439250667,
+ "generated_text": "12/28 14:27",
  "host": "HP"
 }
