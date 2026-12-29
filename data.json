@@ -977,7 +977,7 @@
   {
    "exists": true,
    "git": true,
-   "ver": "v1.75.0"
+   "ver": "v1.73.1"
   },
   {
    "exists": true,
@@ -1022,8 +1022,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1788672249000,
-   "last_msg": "V1.41　系統別不再依賴圖例表，圖塊可歸系統與命名，新增圖面一致性檢查"
+   "last_ts": 1798531488000,
+   "last_msg": "V1.43　可用 progeCAD 轉 DWG，找轉檔程式不限磁碟與版本，可手動指定"
   },
   {
    "exists": true,
@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1798530917000,
-   "last_msg": "handoff-1229：12/29 HP 收工接續清單（彰基 3.57～3.61、下一號 3.62）；期貨技能補 v1.75.0 首頁六格固定"
+   "last_ts": 1798441558000,
+   "last_msg": "期貨趨勢 v1.73.1：紅叉的格子排最後"
   },
   {
    "exists": true,
@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1798530922000,
-   "last_msg": "收工記憶：12/29 HP（彰基 3.57～3.61、期貨首頁 v1.75.0）"
+   "last_ts": 1798442130000,
+   "last_msg": "待辦：照使用者刪除一條（台指 900/49 優化版長期觀察）"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798530999797,
- "generated_text": "12/29 15:56",
- "host": "HP"
+ "generated": 1798531616093,
+ "generated_text": "12/29 16:06",
+ "host": "公司"
 }
