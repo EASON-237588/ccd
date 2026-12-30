@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1798614882000,
-   "last_msg": "台股趨勢儀表板操作說明：十格一頁、不分頁（v1.10.2）"
+   "last_ts": 1798615306000,
+   "last_msg": "台股趨勢儀表板操作說明：電腦版滿版（v1.10.3）"
   },
   {
    "exists": true,
@@ -1071,7 +1071,7 @@
   {
    "exists": true,
    "git": true,
-   "ver": "v1.10.2"
+   "ver": "v1.10.3"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798615074386,
- "generated_text": "12/30 15:17",
+ "generated": 1798615442189,
+ "generated_text": "12/30 15:24",
  "host": "HP"
 }
