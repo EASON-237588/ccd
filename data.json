@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1798623969000,
-   "last_msg": "共用記憶：會議記錄 App「等待彙整」誤判已修（HP 要拉新版並重開服務；公司登入 1/1～1/4 到期）"
+   "last_ts": 1798624101000,
+   "last_msg": "共用記憶：公司的命令列程式已重新登入，新到期日 2027-01-26"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798624079052,
- "generated_text": "12/30 17:47",
+ "generated": 1798624264918,
+ "generated_text": "12/30 17:51",
  "host": "公司"
 }
