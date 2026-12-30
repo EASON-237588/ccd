@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1798624101000,
-   "last_msg": "共用記憶：公司的命令列程式已重新登入，新到期日 2027-01-26"
+   "last_ts": 1798630907000,
+   "last_msg": "共用記憶：補 12/27 華碩漏放的研究（台指 900/49 套 141 個商品）"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798624264918,
- "generated_text": "12/30 17:51",
- "host": "公司"
+ "generated": 1798631324883,
+ "generated_text": "12/30 19:48",
+ "host": "HP"
 }
