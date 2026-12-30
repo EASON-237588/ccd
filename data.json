@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1798613731000,
-   "last_msg": "台股趨勢儀表板操作說明：補 v1.10.0 十格換商品"
+   "last_ts": 1798614455000,
+   "last_msg": "台股趨勢儀表板操作說明：正 2 帳本改看自己日線（v1.10.1）"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798614332236,
- "generated_text": "12/30 15:05",
+ "generated": 1798614520936,
+ "generated_text": "12/30 15:08",
  "host": "HP"
 }
