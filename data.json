@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1798536958000,
-   "last_msg": "新技能：project-notes-update（案子經過補進製作筆記，附讀完核對程式）、handoff-1229b（12/29 公司收工接續）"
+   "last_ts": 1798613731000,
+   "last_msg": "台股趨勢儀表板操作說明：補 v1.10.0 十格換商品"
   },
   {
    "exists": true,
@@ -1065,13 +1065,13 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1798611514000,
-   "last_msg": "公司 12/30 下午收工記憶：彰基企劃書整本簡報第 2 版，與企劃書格式規矩"
+   "last_ts": 1798592615000,
+   "last_msg": "收工記憶：12/30 公司（圓滿三樓 05 版、四樓 02 版、三四五樓結論；四樓圖還沒核定）"
   },
   {
    "exists": true,
    "git": true,
-   "ver": "v1.9.0"
+   "ver": "v1.10.0"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798611695871,
- "generated_text": "12/30 14:21",
- "host": "公司"
+ "generated": 1798613783001,
+ "generated_text": "12/30 14:56",
+ "host": "HP"
 }
