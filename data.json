@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1798725990000,
-   "last_msg": "收工 1231 晚上 公司：圓滿各樓層圖說與 BIM 現況表第 10 版（含改表程式），PDF 已傳華碩"
+   "last_ts": 1798729217000,
+   "last_msg": "收工 1231 晚上 HP：開工例行與拉最新，側邊欄自動封存改 1 天，Revit 2025 試開仍沒授權"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798726187716,
- "generated_text": "12/31 22:09",
- "host": "公司"
+ "generated": 1798729258983,
+ "generated_text": "12/31 23:00",
+ "host": "HP"
 }
