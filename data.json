@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1798810701000,
-   "last_msg": "機電 3D 技能：Revit 外掛匯出做法作廢，改用內建匯出（0101 使用者定）"
+   "last_ts": 1798854478000,
+   "last_msg": "全域規矩：警示聲加「每個階段做完也響」（0102 HP 使用者定，三台都改）"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798814323744,
- "generated_text": "01/01 22:38",
+ "generated": 1798854538398,
+ "generated_text": "01/02 09:48",
  "host": "HP"
 }
