@@ -1065,8 +1065,8 @@
    "exists": true,
    "git": true,
    "ver": "v2.3.0",
-   "last_ts": 1798904769000,
-   "last_msg": "共用記憶：圓滿全棟 3D v1.0.2 手機加圖面生成中進度條"
+   "last_ts": 1798905262000,
+   "last_msg": "共用記憶：圓滿 3D 每段做完直接升版更新到手機版，不再問使用者（1/2 HP 使用者定）"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798904872695,
- "generated_text": "01/02 23:47",
+ "generated": 1798905428442,
+ "generated_text": "01/02 23:57",
  "host": "HP"
 }
