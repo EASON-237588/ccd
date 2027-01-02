@@ -1041,8 +1041,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1798854478000,
-   "last_msg": "全域規矩：警示聲加「每個階段做完也響」（0102 HP 使用者定，三台都改）"
+   "last_ts": 1798858552000,
+   "last_msg": "開工：自查會自動裝兩個自動檢查"
   },
   {
    "exists": true,
@@ -1139,8 +1139,8 @@
    "exists": true,
    "git": true,
    "ver": "",
-   "last_ts": 1798733323000,
-   "last_msg": "1.1.155：新增圓滿機電施工圖盤點（接地到四樓的圖種張數、送審、圖層、工法），附 Excel；先記錄還沒研究"
+   "last_ts": 1798858546000,
+   "last_msg": "工作守則：加第16條與兩個自動檢查的說明"
   },
   {
    "exists": true,
@@ -1293,7 +1293,7 @@
   }
  ],
  "unregistered": [],
- "generated": 1798894416794,
- "generated_text": "01/02 20:53",
+ "generated": 1798900304987,
+ "generated_text": "01/02 22:31",
  "host": "HP"
 }
